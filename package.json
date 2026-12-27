@@ -9,5 +9,12 @@
   },
   "devDependencies": {
     "@playwright/mcp": "0.0.83"
+  },
+  "pnpm": {
+    "overrides": {
+      "es-toolkit@^1": "^1.53.1",
+      "ws@^8": "^8.23.0",
+      "zod@^4": "^4.6.6"
+    }
   }
 }
